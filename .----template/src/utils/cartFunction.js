@@ -91,6 +91,11 @@ else {
     return 0;
 }
 }
+// ----------------is product in cart-----------------------------
+function IsProductInCart(productID){
+    let productCheck= cart.some((value)=>{value.id===productID});
+    return productCheck;
+}
 
 // ==============================EXPORTS==========================================
 export default AddToCart;
@@ -104,3 +109,4 @@ export {CalculateDiscountAmount};
 export {GetFinalTotal};
 export {IsEmptyCart};
 export { GetProductQuantity};
+export {IsProductInCart};
